@@ -3,7 +3,8 @@
   "name": "com.sidehop/mcp",
   "title": "Sidehop",
   "description": "Ask and compare open and uncensored AI models from your own AI app, with live prices and costs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "repository": { "url": "https://github.com/SidehopAI/sidehop-mcp", "source": "github" },
   "websiteUrl": "https://sidehop.com/docs/mcp/",
   "icons": [{ "src": "https://sidehop.com/icon.png", "mimeType": "image/png", "sizes": ["560x560"] }],
   "remotes": [
