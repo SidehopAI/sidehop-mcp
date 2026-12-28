@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sidehop/mcp",
+  "title": "Sidehop",
+  "description": "Ask and compare open and uncensored AI models from your own AI app, with live prices and costs.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/SidehopAI/sidehop-mcp", "source": "github" },
+  "websiteUrl": "https://sidehop.com/docs/mcp/",
+  "icons": [{ "src": "https://sidehop.com/icon.png", "mimeType": "image/png", "sizes": ["560x560"] }],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.sidehop.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Sidehop API key as a Bearer token. Asking models needs it; the model list and prices work without one.",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "A Sidehop API key, from https://sidehop.com/dashboard/settings/keys/",
+              "placeholder": "sk-sidehop-...",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
